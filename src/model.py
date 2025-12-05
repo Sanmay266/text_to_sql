@@ -5,11 +5,15 @@ from pathlib import Path
 from transformers import AutoTokenizer, AutoModelForSeq2SeqLM
 from preprocess import format_input, SCHEMA_CONTEXT
 
+# Get the directory where this script is located
+SCRIPT_DIR = Path(__file__).parent.resolve()
+
 
 class TextToSQL:
     """Text-to-SQL model wrapper."""
     
-    def __init__(self, config_path: str = "../config.yaml", checkpoint: str = None):
+    def __init__(self, config_path: str = None, checkpoint: str = None):
+        config_path = config_path or SCRIPT_DIR.parent / "config.yaml"
         with open(config_path) as f:
             self.config = yaml.safe_load(f)
         

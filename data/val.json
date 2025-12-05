@@ -1,0 +1,402 @@
+[
+  {
+    "question": "Find order_items with quantity greater than 395",
+    "sql": "SELECT * FROM order_items WHERE quantity > 395"
+  },
+  {
+    "question": "Find orders with customer_id greater than 488",
+    "sql": "SELECT * FROM orders WHERE customer_id > 488"
+  },
+  {
+    "question": "Show all products",
+    "sql": "SELECT * FROM products"
+  },
+  {
+    "question": "Get all order_id from orders",
+    "sql": "SELECT order_id FROM orders"
+  },
+  {
+    "question": "Get top 11 products by category",
+    "sql": "SELECT * FROM products ORDER BY category DESC LIMIT 11"
+  },
+  {
+    "question": "Find order_items where unit_price = 'example'",
+    "sql": "SELECT * FROM order_items WHERE unit_price = 'example'"
+  },
+  {
+    "question": "Get all created_at from customers",
+    "sql": "SELECT created_at FROM customers"
+  },
+  {
+    "question": "Find customers where email = 'example'",
+    "sql": "SELECT * FROM customers WHERE email = 'example'"
+  },
+  {
+    "question": "Get top 14 orders by order_date",
+    "sql": "SELECT * FROM orders ORDER BY order_date DESC LIMIT 14"
+  },
+  {
+    "question": "List all order_items",
+    "sql": "SELECT * FROM order_items"
+  },
+  {
+    "question": "Get top 5 customers by country",
+    "sql": "SELECT * FROM customers ORDER BY country DESC LIMIT 5"
+  },
+  {
+    "question": "Show average customer_id from orders",
+    "sql": "SELECT AVG(customer_id) FROM orders"
+  },
+  {
+    "question": "List all orders",
+    "sql": "SELECT * FROM orders"
+  },
+  {
+    "question": "Get all price from products",
+    "sql": "SELECT price FROM products"
+  },
+  {
+    "question": "List all order_items",
+    "sql": "SELECT * FROM order_items"
+  },
+  {
+    "question": "List all order_items",
+    "sql": "SELECT * FROM order_items"
+  },
+  {
+    "question": "Show orders ordered by customer_id",
+    "sql": "SELECT * FROM orders ORDER BY customer_id"
+  },
+  {
+    "question": "Get total city from customers",
+    "sql": "SELECT SUM(city) FROM customers"
+  },
+  {
+    "question": "Get total name from customers",
+    "sql": "SELECT SUM(name) FROM customers"
+  },
+  {
+    "question": "Count all order_items",
+    "sql": "SELECT COUNT(*) FROM order_items"
+  },
+  {
+    "question": "Get total customer_id from orders",
+    "sql": "SELECT SUM(customer_id) FROM orders"
+  },
+  {
+    "question": "Show average order_id from orders",
+    "sql": "SELECT AVG(order_id) FROM orders"
+  },
+  {
+    "question": "Find order_items where item_id = 'example'",
+    "sql": "SELECT * FROM order_items WHERE item_id = 'example'"
+  },
+  {
+    "question": "Get top 8 order_items by order_id",
+    "sql": "SELECT * FROM order_items ORDER BY order_id DESC LIMIT 8"
+  },
+  {
+    "question": "Get top 20 order_items by item_id",
+    "sql": "SELECT * FROM order_items ORDER BY item_id DESC LIMIT 20"
+  },
+  {
+    "question": "Show all orders",
+    "sql": "SELECT * FROM orders"
+  },
+  {
+    "question": "Show all order_items",
+    "sql": "SELECT * FROM order_items"
+  },
+  {
+    "question": "Find order_items where unit_price = 'example'",
+    "sql": "SELECT * FROM order_items WHERE unit_price = 'example'"
+  },
+  {
+    "question": "Find products where product_id = 'example'",
+    "sql": "SELECT * FROM products WHERE product_id = 'example'"
+  },
+  {
+    "question": "Show products ordered by product_id",
+    "sql": "SELECT * FROM products ORDER BY product_id"
+  },
+  {
+    "question": "Show order_items ordered by item_id",
+    "sql": "SELECT * FROM order_items ORDER BY item_id"
+  },
+  {
+    "question": "Count all orders",
+    "sql": "SELECT COUNT(*) FROM orders"
+  },
+  {
+    "question": "List all order_items",
+    "sql": "SELECT * FROM order_items"
+  },
+  {
+    "question": "Find products with price greater than 577",
+    "sql": "SELECT * FROM products WHERE price > 577"
+  },
+  {
+    "question": "Get all price from products",
+    "sql": "SELECT price FROM products"
+  },
+  {
+    "question": "Get top 13 order_items by product_id",
+    "sql": "SELECT * FROM order_items ORDER BY product_id DESC LIMIT 13"
+  },
+  {
+    "question": "Count all customers",
+    "sql": "SELECT COUNT(*) FROM customers"
+  },
+  {
+    "question": "List all customers",
+    "sql": "SELECT * FROM customers"
+  },
+  {
+    "question": "Get top 19 customers by name",
+    "sql": "SELECT * FROM customers ORDER BY name DESC LIMIT 19"
+  },
+  {
+    "question": "List all customers",
+    "sql": "SELECT * FROM customers"
+  },
+  {
+    "question": "Get all created_at from customers",
+    "sql": "SELECT created_at FROM customers"
+  },
+  {
+    "question": "Get top 5 customers by created_at",
+    "sql": "SELECT * FROM customers ORDER BY created_at DESC LIMIT 5"
+  },
+  {
+    "question": "Find order_items with unit_price greater than 85",
+    "sql": "SELECT * FROM order_items WHERE unit_price > 85"
+  },
+  {
+    "question": "Show average item_id from order_items",
+    "sql": "SELECT AVG(item_id) FROM order_items"
+  },
+  {
+    "question": "Get top 6 order_items by product_id",
+    "sql": "SELECT * FROM order_items ORDER BY product_id DESC LIMIT 6"
+  },
+  {
+    "question": "Get top 12 products by category",
+    "sql": "SELECT * FROM products ORDER BY category DESC LIMIT 12"
+  },
+  {
+    "question": "Get all city from customers",
+    "sql": "SELECT city FROM customers"
+  },
+  {
+    "question": "Get all status from orders",
+    "sql": "SELECT status FROM orders"
+  },
+  {
+    "question": "List all order_items",
+    "sql": "SELECT * FROM order_items"
+  },
+  {
+    "question": "Count all customers",
+    "sql": "SELECT COUNT(*) FROM customers"
+  },
+  {
+    "question": "Show average quantity from order_items",
+    "sql": "SELECT AVG(quantity) FROM order_items"
+  },
+  {
+    "question": "List all customers",
+    "sql": "SELECT * FROM customers"
+  },
+  {
+    "question": "Get total product_id from order_items",
+    "sql": "SELECT SUM(product_id) FROM order_items"
+  },
+  {
+    "question": "Get top 19 products by price",
+    "sql": "SELECT * FROM products ORDER BY price DESC LIMIT 19"
+  },
+  {
+    "question": "List all orders",
+    "sql": "SELECT * FROM orders"
+  },
+  {
+    "question": "Find orders with order_id greater than 544",
+    "sql": "SELECT * FROM orders WHERE order_id > 544"
+  },
+  {
+    "question": "Get top 7 customers by name",
+    "sql": "SELECT * FROM customers ORDER BY name DESC LIMIT 7"
+  },
+  {
+    "question": "Show all products",
+    "sql": "SELECT * FROM products"
+  },
+  {
+    "question": "Get all quantity from order_items",
+    "sql": "SELECT quantity FROM order_items"
+  },
+  {
+    "question": "List all order_items",
+    "sql": "SELECT * FROM order_items"
+  },
+  {
+    "question": "Show customers ordered by created_at",
+    "sql": "SELECT * FROM customers ORDER BY created_at"
+  },
+  {
+    "question": "List all products",
+    "sql": "SELECT * FROM products"
+  },
+  {
+    "question": "Show average status from orders",
+    "sql": "SELECT AVG(status) FROM orders"
+  },
+  {
+    "question": "Show average created_at from customers",
+    "sql": "SELECT AVG(created_at) FROM customers"
+  },
+  {
+    "question": "Show all products",
+    "sql": "SELECT * FROM products"
+  },
+  {
+    "question": "Find customers with customer_id greater than 940",
+    "sql": "SELECT * FROM customers WHERE customer_id > 940"
+  },
+  {
+    "question": "Get top 16 customers by country",
+    "sql": "SELECT * FROM customers ORDER BY country DESC LIMIT 16"
+  },
+  {
+    "question": "Count all order_items",
+    "sql": "SELECT COUNT(*) FROM order_items"
+  },
+  {
+    "question": "Get top 15 orders by order_date",
+    "sql": "SELECT * FROM orders ORDER BY order_date DESC LIMIT 15"
+  },
+  {
+    "question": "Get all created_at from customers",
+    "sql": "SELECT created_at FROM customers"
+  },
+  {
+    "question": "Find products with product_id greater than 692",
+    "sql": "SELECT * FROM products WHERE product_id > 692"
+  },
+  {
+    "question": "Show all order_items",
+    "sql": "SELECT * FROM order_items"
+  },
+  {
+    "question": "Get top 13 customers by customer_id",
+    "sql": "SELECT * FROM customers ORDER BY customer_id DESC LIMIT 13"
+  },
+  {
+    "question": "Find order_items where unit_price = 'example'",
+    "sql": "SELECT * FROM order_items WHERE unit_price = 'example'"
+  },
+  {
+    "question": "Show order_items ordered by unit_price",
+    "sql": "SELECT * FROM order_items ORDER BY unit_price"
+  },
+  {
+    "question": "Get all created_at from customers",
+    "sql": "SELECT created_at FROM customers"
+  },
+  {
+    "question": "Get top 14 products by stock_quantity",
+    "sql": "SELECT * FROM products ORDER BY stock_quantity DESC LIMIT 14"
+  },
+  {
+    "question": "Show average price from products",
+    "sql": "SELECT AVG(price) FROM products"
+  },
+  {
+    "question": "Find order_items where order_id = 'example'",
+    "sql": "SELECT * FROM order_items WHERE order_id = 'example'"
+  },
+  {
+    "question": "Count all customers",
+    "sql": "SELECT COUNT(*) FROM customers"
+  },
+  {
+    "question": "Count all products",
+    "sql": "SELECT COUNT(*) FROM products"
+  },
+  {
+    "question": "Show orders ordered by customer_id",
+    "sql": "SELECT * FROM orders ORDER BY customer_id"
+  },
+  {
+    "question": "Get all order_id from orders",
+    "sql": "SELECT order_id FROM orders"
+  },
+  {
+    "question": "Get top 18 customers by customer_id",
+    "sql": "SELECT * FROM customers ORDER BY customer_id DESC LIMIT 18"
+  },
+  {
+    "question": "Get top 20 order_items by quantity",
+    "sql": "SELECT * FROM order_items ORDER BY quantity DESC LIMIT 20"
+  },
+  {
+    "question": "Find products with name greater than 667",
+    "sql": "SELECT * FROM products WHERE name > 667"
+  },
+  {
+    "question": "Show customers ordered by customer_id",
+    "sql": "SELECT * FROM customers ORDER BY customer_id"
+  },
+  {
+    "question": "Count all customers",
+    "sql": "SELECT COUNT(*) FROM customers"
+  },
+  {
+    "question": "List all customers",
+    "sql": "SELECT * FROM customers"
+  },
+  {
+    "question": "Find products where name = 'example'",
+    "sql": "SELECT * FROM products WHERE name = 'example'"
+  },
+  {
+    "question": "Get all stock_quantity from products",
+    "sql": "SELECT stock_quantity FROM products"
+  },
+  {
+    "question": "Get total customer_id from customers",
+    "sql": "SELECT SUM(customer_id) FROM customers"
+  },
+  {
+    "question": "Get top 20 products by price",
+    "sql": "SELECT * FROM products ORDER BY price DESC LIMIT 20"
+  },
+  {
+    "question": "Find orders where order_id = 'example'",
+    "sql": "SELECT * FROM orders WHERE order_id = 'example'"
+  },
+  {
+    "question": "Find customers with email greater than 946",
+    "sql": "SELECT * FROM customers WHERE email > 946"
+  },
+  {
+    "question": "Find customers with name greater than 863",
+    "sql": "SELECT * FROM customers WHERE name > 863"
+  },
+  {
+    "question": "Get total order_id from order_items",
+    "sql": "SELECT SUM(order_id) FROM order_items"
+  },
+  {
+    "question": "Count all order_items",
+    "sql": "SELECT COUNT(*) FROM order_items"
+  },
+  {
+    "question": "Get top 14 products by price",
+    "sql": "SELECT * FROM products ORDER BY price DESC LIMIT 14"
+  },
+  {
+    "question": "Get all category from products",
+    "sql": "SELECT category FROM products"
+  }
+]

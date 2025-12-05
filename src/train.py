@@ -13,14 +13,20 @@ from transformers import (
 )
 from preprocess import format_input
 
+# Get the directory where this script is located
+SCRIPT_DIR = Path(__file__).parent.resolve()
 
-def load_config(config_path: str = "../config.yaml") -> dict:
+
+def load_config(config_path: str = None) -> dict:
+    config_path = config_path or SCRIPT_DIR.parent / "config.yaml"
     with open(config_path) as f:
         return yaml.safe_load(f)
 
 
 def load_data(path: str) -> list[dict]:
-    with open(path) as f:
+    # Resolve relative paths from project root
+    full_path = SCRIPT_DIR.parent / path if not Path(path).is_absolute() else path
+    with open(full_path) as f:
         return json.load(f)
 
 
@@ -47,7 +53,7 @@ def preprocess_function(examples, tokenizer, config):
     return model_inputs
 
 
-def train(config_path: str = "../config.yaml"):
+def train(config_path: str = None):
     """Fine-tune the model."""
     config = load_config(config_path)
     
@@ -74,7 +80,7 @@ def train(config_path: str = "../config.yaml"):
     
     # Training arguments
     training_args = Seq2SeqTrainingArguments(
-        output_dir=config["training"]["output_dir"],
+        output_dir=str(SCRIPT_DIR.parent / config["training"]["output_dir"]),
         num_train_epochs=config["training"]["epochs"],
         per_device_train_batch_size=config["training"]["batch_size"],
         per_device_eval_batch_size=config["training"]["batch_size"],
@@ -102,7 +108,7 @@ def train(config_path: str = "../config.yaml"):
     
     # Train
     trainer.train()
-    trainer.save_model(config["training"]["output_dir"] + "/final")
+    trainer.save_model(str(SCRIPT_DIR.parent / config["training"]["output_dir"]) + "/final")
     print(f"Model saved to {config['training']['output_dir']}/final")
 
 
